@@ -811,3 +811,42 @@ section {
     color: #888;
     font-size: 12px;
 }
+
+/* Product Details Page */
+
+.product-details {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+    background: #121e32;
+    border: 1px solid #263c5c;
+    border-radius: 15px;
+}
+
+.product-details img {
+    width: 100%;
+    max-width: 350px;
+    height: 350px;
+    object-fit: contain;
+    display: block;
+    margin: 20px auto;
+}
+
+.product-details h2 {
+    color: #00d9ff;
+    margin-bottom: 20px;
+}
+
+.product-details p {
+    color: white;
+    font-size: 18px;
+    margin: 15px;
+}
+
+.availability {
+    display: block;
+    color: #00ff88;
+    font-weight: bold;
+    margin: 10px 0;
+}

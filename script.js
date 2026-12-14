@@ -73,3 +73,7 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+function openDetails(phoneName) {
+    window.location.href = "details.html?phone=" + encodeURIComponent(phoneName);
+}

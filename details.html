@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفاصيل الموبايل | AHMED STORE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>AHMED STORE</h1>
+        <a href="index.html">العودة للرئيسية</a>
+    </header>
+
+    <main class="product-details">
+        <h2 id="phoneName">تفاصيل الموبايل</h2>
+
+        <img id="phoneImage" src="" alt="صورة الموبايل">
+
+        <p id="phoneCondition"></p>
+        <p id="phonePrice"></p>
+        <p id="phoneAvailability"></p>
+        <p id="phoneDescription"></p>
+
+        <a href="index.html#contact" class="btn">تواصل معنا</a>
+    </main>
+
+    <script>
+    const phoneName = new URLSearchParams(window.location.search).get("phone");
+console.log(phoneName);
+        const phones = {
+            "Samsung Galaxy A55": {
+        image: "images/samsung-a55.jpg",
+                condition: "جديد",
+                price: "السعر عند التواصل",
+        availability: "يرجى التواصل للتأكد من التوفر",
+                description: "جهاز جديد بحالة ممتازة."
+            },
+
+            "iPhone 13": {
+                image: "images/iphone-13.jpg",
+                condition: "مستعمل",
+                availability: "يرجى التواصل للتأكد من التوفر",
+                description: "جهاز مستعمل بحالة تجريبية."
+            },
+
+            "Redmi Note 13": {
+                image: "images/redmi-note-13.jpg",
+                condition: "جديد",
+                availability: "يرجى التواصل للتأكد من التوفر",
+                description: "جهاز جديد بحالة ممتازة."
+            },
+
+            "Samsung S22": {
+                image: "images/samsung-s22.jpg",
+                condition: "مستعمل",
+                availability: "يرجى التواصل للتأكد من التوفر",
+                description: "جهاز مستعمل بحالة تجريبية."
+            }
+        };
+
+        const phone = phones[phoneName];
+
+        if (phone) {
+            document.getElementById("phoneName").textContent = phoneName;
+            document.getElementById("phoneImage").src = phone.image;
+        document.getElementById("phoneAvailability").textContent = "حالة التوفر: " + (phone.availability || "غير محدد");
+            document.getElementById("phoneCondition").textContent = "الحالة: " + phone.condition;
+            document.getElementById("phonePrice").textContent = phone.price || "السعر عند التواصل";
+
+            document.getElementById("phoneDescription").textContent = phone.description;
+        }
+    </script>
+
+</body>
+</html>
