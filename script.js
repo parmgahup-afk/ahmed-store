@@ -77,3 +77,16 @@ document.addEventListener("DOMContentLoaded", function () {
 function openDetails(phoneName) {
     window.location.href = "details.html?phone=" + encodeURIComponent(phoneName);
 }
+
+// تسجيل التطبيق كـ PWA
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(function () {
+                console.log("PWA is ready!");
+            })
+            .catch(function (error) {
+                console.log("Service Worker Error:", error);
+            });
+    });
+}

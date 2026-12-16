@@ -1,0 +1,19 @@
+{
+  "name": "AHMED STORE",
+  "short_name": "AHMED STORE",
+  "description": "متجر أحمد للهواتف والإكسسوارات",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#00bcd4",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
